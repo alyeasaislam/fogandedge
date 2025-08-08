@@ -1,0 +1,28 @@
+Starting Smart Perimeter Surveillance for Energy Generation Facilities Using Fog Computings...
+Creating cloudModule on device cloud
+Creating healthAnalysisModule on device fog-node
+Creating biometricModule on device edge-device
+0.0 Submitted application smart-perimeter-surveillance
+=========================================
+============== RESULTS ==================
+=========================================
+EXECUTION TIME : 235
+=========================================
+APPLICATION LOOP DELAYS
+=========================================
+[PIR, biometricModule, healthAnalysisModule, cloudModule, EMERGENCY_ALERT] ---> 35.272499999999944
+[CAMERA, biometricModule, healthAnalysisModule, HEALTH_NOTIFICATION] ---> 14.70224683544293
+=========================================
+TUPLE CPU EXECUTION DELAY
+=========================================
+FENCING ---> 1.4500000000000455
+_BIOMETRIC_TO_ANALYSIS_ ---> 0.41249999999990905
+PIR ---> 3.0
+_ANALYSIS_TO_CLOUD_ ---> 0.21000000000003638
+CAMERA ---> 3.0
+=========================================
+cloud : Energy Consumed = 3698020.874999926
+fog-node : Energy Consumed = 240755.0000000157
+edge-device : Energy Consumed = 239058.5
+Cost of execution in cloud = 78416.7000000095
+Total network usage = 20660.8
